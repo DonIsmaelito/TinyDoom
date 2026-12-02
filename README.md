@@ -10,6 +10,10 @@ There are two models, trained on the same data with the same loss:
 - `cnn`: an action-conditioned CNN that sees only the current frame.
 - `convgru`: the same network with a ConvGRU memory, which first observes four frames.
 
+## Live demo
+
+See the [live Doom handoff](TinyDoom-research/live_handoff/README.md) for the playable kiosk, headless checks, and next research task.
+
 ## Setup
 
 Tested with Python 3.12 on Linux.
