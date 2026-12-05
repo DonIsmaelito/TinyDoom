@@ -1,6 +1,9 @@
 \documentclass{article}
 \PassOptionsToPackage{numbers,compress}{natbib}
 \usepackage[final]{neurips_2026}
+\makeatletter
+\renewcommand{\@notice}{\enlargethispage{2\baselineskip}}
+\makeatother
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
 \usepackage{hyperref,url,booktabs,amsmath,amsfonts,microtype,xcolor,graphicx}
@@ -1891,11 +1894,13 @@ Slide the picture sideways & 0.03740 & 0.03073\\\bottomrule
 \end{table}
 
 \section{Conclusion, Future Work and Code}
-If my dad let go of the keys halfway down a hallway, could a model keep playing? In this one maze, sometimes it could. Learner-0, which had practiced on positions an earlier player got itself into, found the armor on 64 of 97 simulated handoffs. Even when the player failed, it helped to look at what the other models had learned. The four-step CNN could draw a recognizable turn ten moves ahead. The wall-distance model could usually tell which turn gave the player more room. Neither of those answers told me the armor was down that hall.
+Could a companion pick up where my dad left off? In one Doom maze, a player could do it from screenshots alone. Learner-0 found the armor on 64 of 97 simulated handoffs, the most of the pixel players on those starts. I suspect it helped to practice in places an earlier player had wandered into. A teacher who knows the route rarely shows you what to do when you're facing the wrong wall. For drawing the maze ten moves ahead, the four-step CNN did best. Practicing on its own imperfect drawings gave it a chance to recover when it put a wall edge in slightly the wrong place.
 
-The part I would change next is when the companion decides to interfere. The opening model saved 39 runs and cost the player 35 it could already finish. I would let the player continue unless the predicted chance of a pickup was clearly higher after a turn. I could set that margin on training rounds, then count rescues and spoiled wins on fresh handoffs in this maze and a second one. The last test would have to involve a person. I'd want to know whether the companion helped them through a difficult stretch and how it felt to take the keys back.
+The result I keep coming back to is four extra pickups in a separate test of 1,121 handoffs. Changing the opening rescued 39 runs and spoiled 35 the original player would have finished. I think a researcher testing a shared-control robot arm could borrow that comparison. In simulation, replay the same reach for a cup with and without a steering correction. Count the grasps the correction saves and the ones it knocks off course.
 
-The TinyDoom repository includes the \href{https://github.com/DonIsmaelito/TinyDoom/tree/main/TinyDoom-research/miniworld_transfer}{forecasting code and comparisons} and the \href{https://github.com/DonIsmaelito/TinyDoom/tree/main/TinyDoom-research/action_outcome}{player training, handoff results and replay checks}.
+With more time, I'd let the Doom player continue unless another opening had a clear predicted advantage, then test that rule in a second maze. After that I'd like to sit down with my dad again and let him tell me when he wanted a hand and how it felt to take the keys back.
+
+Code and replay instructions are available at \url{https://github.com/DonIsmaelito/TinyDoom}.
 
 \clearpage
 \section{AI Disclosure}
@@ -1997,7 +2002,5 @@ The pickup model changed the opening on 358 starts. On 284 of those, the ending 
 
 \subsection*{Training settings and evidence}
 The original CNN had 371,235 weights and the ConvGRU had 786,147. The one- and four-step CNN fits used the same starts, Adam at 0.0003 and batches of 32. I selected the checkpoint by ten-step validation error. To estimate uncertainty on the reserved rounds, I resampled whole rounds so overlapping windows stayed together. The opening models used binary cross-entropy for pickup and smooth L1 for travel, with AdamW at 0.001, 1,000 updates of 64 examples, and two matched initializations.
-\par\smallskip
-\noindent{\footnotesize The \href{https://github.com/DonIsmaelito/TinyDoom/tree/main/TinyDoom-research/miniworld_transfer}{forecast comparisons} and \href{https://github.com/DonIsmaelito/TinyDoom/tree/main/TinyDoom-research/action_outcome}{handoff comparisons and replay checks} document the underlying runs.}
 
 \end{document}
