@@ -1,0 +1,36 @@
+name: Score frozen MiniWorld history
+on:
+  push:
+    branches: [research/miniworld-history]
+    paths: ['TinyDoom-research/miniworld_transfer/history_benchmark.py', 'TinyDoom-research/miniworld_transfer/collect_forks.py', '.github/workflows/miniworld-history.yml']
+permissions:
+  contents: read
+jobs:
+  evaluate:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: 09f66c07dcba82e10d2d2893b0e6ffbeb36d8a58
+          path: exports
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: sudo apt-get update -qq && sudo apt-get install -y xvfb xauth libglu1-mesa libgl1-mesa-dri
+      - run: pip install -r TinyDoom-research/miniworld_transfer/requirements.txt onnxruntime==1.20.1
+      - name: Replay and score fresh starts on CPU
+        env:
+          LIBGL_ALWAYS_SOFTWARE: '1'
+          OPENBLAS_NUM_THREADS: '1'
+        run: |
+          B=TinyDoom-research/miniworld_transfer
+          xvfb-run -a python "$B/collect_forks.py" --first-seed 51000 --count 128 --verify-replay --out "$RUNNER_TEMP/forks"
+          python "$B/history_benchmark.py" --models exports/demo/models --forks "$RUNNER_TEMP/forks" --out "$RUNNER_TEMP/report"
+          cp "$RUNNER_TEMP/forks/manifest.json" "$RUNNER_TEMP/report/manifest.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: history-scores
+          path: ${{ runner.temp }}/report
+          retention-days: 14

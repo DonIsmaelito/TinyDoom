@@ -1,4 +1,5 @@
 """Collect fixed action forks under the MiniWorld renderer. Output is synthetic."""
+from collections import deque
 import argparse
 import hashlib
 import json
@@ -45,9 +46,11 @@ def collect(env, seed):
         obs, _ = env.reset(seed=seed)
         layout = layout_id(world)
         prefix_hash = hashlib.sha256(obs.tobytes())
+        context = deque([image(obs)], maxlen=4)
         for action in prefix:
             obs, _, terminal, truncated, _ = env.step(buttons[action])
             prefix_hash.update(obs.tobytes())
+            context.append(image(obs))
             if terminal or truncated:
                 if index:
                     raise RuntimeError(f'Prefix termination mismatch at {seed}')
@@ -55,6 +58,8 @@ def collect(env, seed):
         anchor = (layout, prefix_hash.hexdigest(), pose(world).tobytes(), world.step_count)
         if index and anchor != reference:
             raise RuntimeError(f'Branch replay mismatch at {seed}')
+        if index == 0:
+            history = np.stack(context)
         reference = anchor
         frames[index, 0], poses[index, 0], valid[index, 0] = image(obs), pose(world), True
         stop = 'horizon'
@@ -65,7 +70,8 @@ def collect(env, seed):
                 stop = 'terminated' if terminal else 'truncated'
                 break
         stops.append(stop)
-    return layout, dict(frames=frames, poses=poses, valid=valid, stops=stops, actions=ACTIONS)
+    return layout, dict(frames=frames, poses=poses, valid=valid, stops=stops, actions=ACTIONS,
+                        history=history, history_actions=prefix[-3:])
 
 
 def main():
