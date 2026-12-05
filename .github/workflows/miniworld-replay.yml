@@ -42,3 +42,14 @@ jobs:
           name: miniworld-smoke-forks
           path: ${{ runner.temp }}/forks
           retention-days: 7
+      - name: Collect the fixed development population
+        if: contains(github.event.head_commit.message, 'Collect the MiniWorld development forks')
+        env:
+          LIBGL_ALWAYS_SOFTWARE: '1'
+        run: xvfb-run -a python TinyDoom-research/miniworld_transfer/collect_forks.py --first-seed 10000 --count 128 --out "$RUNNER_TEMP/development"
+      - uses: actions/upload-artifact@v4
+        if: contains(github.event.head_commit.message, 'Collect the MiniWorld development forks')
+        with:
+          name: miniworld-development-forks
+          path: ${{ runner.temp }}/development
+          retention-days: 7
