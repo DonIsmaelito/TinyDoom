@@ -1,0 +1,30 @@
+{
+  "summary": [
+    {
+      "population": "selected_demo",
+      "episodes": 4,
+      "transitions": 344,
+      "unique_episode_hashes": 4,
+      "unique_initial_frames": 4,
+      "min_actions": 44,
+      "max_actions": 100,
+      "forward_fraction": 0.43023255813953487,
+      "left_fraction": 0.2761627906976744,
+      "right_fraction": 0.2936046511627907
+    },
+    {
+      "population": "development_seed20261201",
+      "episodes": 12,
+      "transitions": 1200,
+      "unique_episode_hashes": 12,
+      "unique_initial_frames": 12,
+      "min_actions": 100,
+      "max_actions": 100,
+      "forward_fraction": 0.44583333333333336,
+      "left_fraction": 0.2833333333333333,
+      "right_fraction": 0.2708333333333333
+    }
+  ],
+  "overlapping_episode_hashes": 0,
+  "overlapping_initial_frame_hashes": 0
+}

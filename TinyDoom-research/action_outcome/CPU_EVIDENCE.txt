@@ -1,0 +1,31 @@
+TinyDoom CPU fork labels · December 4, 2026
+
+Decision
+The CPU prerequisites for proposing the bounded GPU comparison passed. The training requirement was 50 distinct starts on which the choice changed pickup success. We observed 852. The validation requirement was ten percentage points of hindsight pickup headroom over keeping epoch 5. We measured 15.9 percentage points. All generation and verification ran on CPU. GPU training has not begun.
+
+What a row means
+We reproduced a synthetic handoff in three copies of the real My Way Home engine. One copy kept running the frozen epoch-5 policy. One turned left twice and walked forward six times. The other did the same to the right. Both then went back to epoch 5. Each started with identical pixels, pose and time and had at most 96 decisions to pick up the armor. We intervened at handoff on every usable start. The earlier CPU study intervened later, only on suspected stalls. Its pickup rate answers a different question.
+
+Training
+2,400 scheduled, 2,237 usable, 2,019 complete movement pairs and 1,322 pairs differing by at least eight map units. Continue picked up armor on 831, always left on 637, and always right on 653. One or more choices succeeded on 1,147. The 316 additional possible pickups give 14.1 percentage points of headroom (95% interval 12.7 to 15.6 points).
+The 852 conflicting-outcome starts had 852 distinct four-frame RGB hashes.
+
+Fresh validation A
+600 scheduled, 560 usable, 506 complete movement pairs and 331 pairs differing by at least eight map units. Continue picked up armor on 212, always left on 162, and always right on 173. One or more choices succeeded on 304. The 92 additional possible pickups give 16.4 percentage points of headroom (95% interval 13.6 to 19.7 points).
+
+Fresh validation B
+600 scheduled, 561 usable, 512 complete movement pairs and 337 pairs differing by at least eight map units. Continue picked up armor on 193, always left on 159, and always right on 138. One or more choices succeeded on 279. The 86 additional possible pickups give 15.3 percentage points of headroom (95% interval 12.6 to 18.5 points).
+
+Both fresh populations
+1,200 scheduled, 1,121 usable, 1,018 complete movement pairs and 668 pairs differing by at least eight map units. Continue picked up armor on 405, always left on 321, and always right on 311. One or more choices succeeded on 583. The 178 additional possible pickups give 15.9 percentage points of headroom (95% interval 13.9 to 18.1 points).
+Patterns over 1,121 usable handoffs: all three collected armor on 127, none collected it on 538, and the choice changed the outcome on 456. Only continuing worked on 114. Among failures of continuing, only left worked on 69, only right on 73, and either recovery worked on 36.
+Among 245 material left/right pairs where only one eventually reached the armor, the physically farther move got the armor on 134. Travel and pickup are separate targets.
+
+What the decision buys
+There are enough examples and enough possible improvement for a small, matched GPU comparison. The measured headroom is what an observer who already knows all outcomes could gain. A trained selector must make its decision from the starting pictures. The strongest fixed arm and unchanged epoch 5 are both available as controls.
+
+Reproducibility
+Every archived four-frame picture was decoded and checked against its raw RGB hash. The independent reference verifier used the original per-tic recorder on 30 representative starts. The dataset preserves the actual prefix and candidate action traces, terminal causes, partial-motion masks, privileged wall/route diagnostics, and all exclusions. Checksums for the map, engine and checkpoint accompany it. These are development results on one maze. The old confirmation data and the live kiosk were untouched.
+
+Files for the research agent
+forks.sqlite3 contains the labeled examples, summary.json the counts and intervals, and How to use the labels.txt the schema, input restrictions, and replay commands. The archive includes source and checksums. Open this text file alone for the aggregate handoff.

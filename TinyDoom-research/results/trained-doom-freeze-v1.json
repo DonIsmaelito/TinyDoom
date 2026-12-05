@@ -1,0 +1,39 @@
+{
+  "candidate_run_id": "cnn-k4-30ep-seed0-cont-v1",
+  "schema_version": 1,
+  "sha256": {
+    "TinyDoom-demo/demo/models/cnn.onnx": "4614f4b14c649c81d8348b6c6fd748d7808256ee4f0988970b6d583954d0e87a",
+    "TinyDoom-demo/demo/models/convgru.onnx": "2431c779560bf2c3038e484b033e2ebaabbc913cc70c9f80d7c7e2c318725b89",
+    "TinyDoom-research/evaluate_onnx.py": "7799723cbe59671214887363983b2be301f9789fee542305efdad2cf542ce5d9",
+    "TinyDoom-research/ideas/confirm_trained_doom.py": "f10a426e7752cf91eb069ecd21174dfa03d72143bf2ea14fd3043f31c9e81554",
+    "TinyDoom-research/results/dataset-fingerprints.json": "65ecf56ddd4f9fe4cd14d35c8125cabbe76cf03294b908cd0e2254b519c65d97",
+    "TinyDoom-research/results/extra-training-fingerprints.json": "18cefc07809fdeedf9ad81ebb22f55d8a5f1fe7d8d79541800c672e4fa0a9d2f",
+    "TinyDoom-research/results/training/cnn-k4-10ep-seed0/best.pt": "9af45b35e9dd4d52e85f9e6dc06abc4fef7c0295233fe6a76334b93f63f566fb",
+    "TinyDoom-research/results/training/cnn-k4-10ep-seed0/verification.json": "0350d70f0d86f452d08f9f4df701a9004a663bb57e857ea8439a37da515aa7cd",
+    "TinyDoom-research/results/training/cnn-k4-30ep-seed0-cont-v1/best.pt": "ba0eebccd49f0bc31b1dc95761449e68ea673aaddda880dd8355fa9ee671a8ed",
+    "TinyDoom-research/results/training/cnn-k4-30ep-seed0-cont-v1/verification.json": "459f4cd4ab004556dcca3607b229a380927282307d8da42be2dd3a3dd46a42e5",
+    "TinyDoom-research/trained-doom-confirmation-protocol.md": "2d4758226f4d3e765943f688173bb158ddf9a418d6f0f693dead6aaf2fff0725",
+    "TinyDoom/data.py": "dc479808eaccd314e4cab5538bef51b350037362379dadf3e2be51036ecdf60d",
+    "TinyDoom/model.py": "06374a4bcb47e69671995c8bf322f538d636c1131533924a944b543daae7c982"
+  },
+  "spec": {
+    "bootstrap_draws": 20000,
+    "bootstrap_seed": 20261203,
+    "context_frames": 4,
+    "ensemble_weights": [
+      0.5,
+      0.5
+    ],
+    "frame_skip": 4,
+    "holdout_seed": 20261203,
+    "primary": "window-weighted candidate minus original_k4 step-10 normalized RGB MAE",
+    "report_steps": [
+      1,
+      5,
+      10
+    ],
+    "rollout_steps": 10,
+    "scenario": "my_way_home",
+    "stride": 1
+  }
+}

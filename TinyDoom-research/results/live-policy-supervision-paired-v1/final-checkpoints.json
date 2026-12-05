@@ -1,0 +1,50 @@
+{
+  "checkpoints": [
+    {
+      "seed": 0,
+      "arm": "route",
+      "path": "route-0-final.pt",
+      "sha256": "bc572ab9f8814158118f1d76142f0793c878c9e6ee4e196c1c4aa57bb19b49b3",
+      "initial_hash": "959960fabdd0ec736b362b4f741015c6dd0ff1282f5b6cfa142da1e11dd38178",
+      "updates": 448,
+      "common": 10752,
+      "supplement": 3584,
+      "seconds": 47.47629041699838
+    },
+    {
+      "seed": 0,
+      "arm": "learner",
+      "path": "learner-0-final.pt",
+      "sha256": "db3310f00ef6c7f7f0978cee1bb0e3ad9d3e2b58e23ef6cb5191a8b66d70501b",
+      "initial_hash": "959960fabdd0ec736b362b4f741015c6dd0ff1282f5b6cfa142da1e11dd38178",
+      "updates": 448,
+      "common": 10752,
+      "supplement": 3584,
+      "seconds": 45.202751971002726
+    },
+    {
+      "seed": 1,
+      "arm": "route",
+      "path": "route-1-final.pt",
+      "sha256": "6d23bf0f4b400a8d23c69a43681a6b4d80fda59c1207089f70c0752cd51a5885",
+      "initial_hash": "b2d21d962c90fda0b509293527f39bf8a69ee75e90112e919c75cec456c35dd7",
+      "updates": 448,
+      "common": 10752,
+      "supplement": 3584,
+      "seconds": 44.5395297990035
+    },
+    {
+      "seed": 1,
+      "arm": "learner",
+      "path": "learner-1-final.pt",
+      "sha256": "861eb396cb20825fad26b1458fb83f9d66d08214cc9cf0d4392f93ed59d77306",
+      "initial_hash": "b2d21d962c90fda0b509293527f39bf8a69ee75e90112e919c75cec456c35dd7",
+      "updates": 448,
+      "common": 10752,
+      "supplement": 3584,
+      "seconds": 45.205194271002256
+    }
+  ],
+  "training_plan_sha256": "1bd6006ddb3a092ea91c60e2219b452daa6f5d91fdf915fcecfe8feae0a0f17b",
+  "wall_seconds": 184.05562044600083
+}

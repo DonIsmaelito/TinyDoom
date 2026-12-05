@@ -1,0 +1,139 @@
+{
+  "scheduled": 100,
+  "usable": 97,
+  "methods": {
+    "96": {
+      "epoch5": 38.0,
+      "route-0": 41.0,
+      "route-1": 40.0,
+      "learner-0": 44.0,
+      "learner-1": 38.0,
+      "vote": 43.0,
+      "uniform_single": 40.75
+    },
+    "525": {
+      "epoch5": 48.0,
+      "route-0": 58.0,
+      "route-1": 55.0,
+      "learner-0": 64.0,
+      "learner-1": 59.0,
+      "vote": 63.0,
+      "uniform_single": 59.0
+    }
+  },
+  "paired": {
+    "96": {
+      "epoch5": {
+        "mean": 0.05154639175257732,
+        "ci95": [
+          -0.07216494845360824,
+          0.16494845360824742
+        ],
+        "gained_equivalent": 20.0,
+        "lost_equivalent": 15.0
+      },
+      "route-0": {
+        "mean": 0.020618556701030927,
+        "ci95": [
+          -0.07216494845360824,
+          0.1134020618556701
+        ],
+        "gained_equivalent": 12.0,
+        "lost_equivalent": 10.0
+      },
+      "route-1": {
+        "mean": 0.030927835051546393,
+        "ci95": [
+          -0.061855670103092786,
+          0.12371134020618557
+        ],
+        "gained_equivalent": 11.0,
+        "lost_equivalent": 8.0
+      },
+      "learner-0": {
+        "mean": -0.010309278350515464,
+        "ci95": [
+          -0.09278350515463918,
+          0.061855670103092786
+        ],
+        "gained_equivalent": 7.0,
+        "lost_equivalent": 8.0
+      },
+      "learner-1": {
+        "mean": 0.05154639175257732,
+        "ci95": [
+          -0.030927835051546393,
+          0.13402061855670103
+        ],
+        "gained_equivalent": 11.0,
+        "lost_equivalent": 6.0
+      },
+      "uniform_single": {
+        "mean": 0.023195876288659795,
+        "ci95": [
+          -0.03608247422680412,
+          0.08247422680412371
+        ],
+        "gained_equivalent": 10.25,
+        "lost_equivalent": 8.0
+      }
+    },
+    "525": {
+      "epoch5": {
+        "mean": 0.15463917525773196,
+        "ci95": [
+          0.05154639175257732,
+          0.25773195876288657
+        ],
+        "gained_equivalent": 22.0,
+        "lost_equivalent": 7.0
+      },
+      "route-0": {
+        "mean": 0.05154639175257732,
+        "ci95": [
+          -0.030927835051546393,
+          0.13402061855670103
+        ],
+        "gained_equivalent": 11.0,
+        "lost_equivalent": 6.0
+      },
+      "route-1": {
+        "mean": 0.08247422680412371,
+        "ci95": [
+          0.0,
+          0.16494845360824742
+        ],
+        "gained_equivalent": 13.0,
+        "lost_equivalent": 5.0
+      },
+      "learner-0": {
+        "mean": -0.010309278350515464,
+        "ci95": [
+          -0.08247422680412371,
+          0.05154639175257732
+        ],
+        "gained_equivalent": 5.0,
+        "lost_equivalent": 6.0
+      },
+      "learner-1": {
+        "mean": 0.041237113402061855,
+        "ci95": [
+          -0.041237113402061855,
+          0.12371134020618557
+        ],
+        "gained_equivalent": 10.0,
+        "lost_equivalent": 6.0
+      },
+      "uniform_single": {
+        "mean": 0.041237113402061855,
+        "ci95": [
+          -0.010309278350515464,
+          0.09020618556701031
+        ],
+        "gained_equivalent": 9.75,
+        "lost_equivalent": 5.75
+      }
+    }
+  },
+  "provisional_native_win": false
+}

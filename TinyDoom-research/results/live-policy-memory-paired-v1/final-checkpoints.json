@@ -1,0 +1,38 @@
+{
+  "training_plan_sha256": "24e209d2582f1ba78107b9bdcd54ff44d8cabfb4891d22c8ffd7035fbc41ff24",
+  "checkpoints": [
+    {
+      "arm": "four",
+      "seed": 0,
+      "path": "four-0-final.pt",
+      "sha256": "331798084ae74d8cdb4ea510af9df32e249e0483d4118da6f53d0ed194428280",
+      "initialization_sha256": "6a24278d2d27a2192aecea8387584746beb8d0a8d9c8b1e5b906e3759787d75d",
+      "updates": 2330
+    },
+    {
+      "arm": "continuous",
+      "seed": 0,
+      "path": "continuous-0-final.pt",
+      "sha256": "c2bbc0097dc42dd3db8ef6712f8b71b9c6e276d1f7aa179a2e16de22c7b0c599",
+      "initialization_sha256": "6a24278d2d27a2192aecea8387584746beb8d0a8d9c8b1e5b906e3759787d75d",
+      "updates": 2330
+    },
+    {
+      "arm": "four",
+      "seed": 1,
+      "path": "four-1-final.pt",
+      "sha256": "643bd199deebce933c8ad1282a8fa10925e97ae8fac26f509884d662624b7498",
+      "initialization_sha256": "df71ad83e2390d405e13391bfd5cc096c09a6aed907e8999fea09c2c652e2086",
+      "updates": 2330
+    },
+    {
+      "arm": "continuous",
+      "seed": 1,
+      "path": "continuous-1-final.pt",
+      "sha256": "9e527abe643a6d1e008960987c2da32a925b510f2cc08970f5244ab8616c3fa1",
+      "initialization_sha256": "df71ad83e2390d405e13391bfd5cc096c09a6aed907e8999fea09c2c652e2086",
+      "updates": 2330
+    }
+  ],
+  "wall_seconds": 351.7536141419987
+}

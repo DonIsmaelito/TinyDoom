@@ -1,0 +1,38 @@
+name: Publish verified action outcome inputs
+on:
+  push:
+    branches: [research/action-outcome-pilot]
+    paths: [TinyDoom-research/action_outcome/input-archive.json]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    if: github.repository == 'DonIsmaelito/TinyDoom' && github.ref == 'refs/heads/research/action-outcome-pilot'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Assemble the verified synthetic inputs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 TinyDoom-research/action_outcome/fetch_inputs.py "$RUNNER_TEMP/pilot-inputs.zip" --parts
+      - name: Publish the versioned release asset
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          tag=action-outcome-inputs-v1
+          if gh release view "$tag" >/dev/null 2>&1; then
+            if gh release view "$tag" --json assets --jq '.assets[].name' | grep -Fxq pilot-inputs.zip; then
+              mkdir "$RUNNER_TEMP/verify"
+              gh release download "$tag" --pattern pilot-inputs.zip --dir "$RUNNER_TEMP/verify"
+              cmp "$RUNNER_TEMP/pilot-inputs.zip" "$RUNNER_TEMP/verify/pilot-inputs.zip"
+            else
+              gh release upload "$tag" "$RUNNER_TEMP/pilot-inputs.zip"
+            fi
+          else
+            gh release create "$tag" "$RUNNER_TEMP/pilot-inputs.zip" --target "$GITHUB_SHA" --latest=false --title "TinyDoom action outcome pilot inputs" --notes "Verified synthetic forks and frozen CPU baseline inputs. SHA-256 b9e72a19b12df73484b1a30b656e148bd61c6bf559266b25edb01672b1ddf6f8."
+          fi

@@ -1,0 +1,31 @@
+{
+  "map": "My Way Home",
+  "policy": "learner-0",
+  "checkpoint_sha256": "db3310f00ef6c7f7f0978cee1bb0e3ad9d3e2b58e23ef6cb5191a8b66d70501b",
+  "vizdoom": "1.3.3",
+  "torch": "2.15.0",
+  "start": "spawn frame repeated four times",
+  "selection": "consecutive seeds from 617000, stop at first pickup or eight rounds",
+  "runs": [
+    {
+      "seed": 617000,
+      "decisions": 79,
+      "tics": 316,
+      "pickup_tic_after_spawn": 315,
+      "armor_at_spawn": 0,
+      "armor_at_stop": 100,
+      "result": "armor pickup",
+      "action_trace_sha256": "889176f2af417c6b119d20361577adf1753d58312d0cbad75a8cb38aebaa0c69"
+    }
+  ],
+  "independent_replay": {
+    "seed": 617000,
+    "decisions": 79,
+    "tics": 316,
+    "pickup_tic_after_spawn": 315,
+    "armor_at_spawn": 0,
+    "armor_at_stop": 100,
+    "result": "armor pickup",
+    "action_trace_sha256": "889176f2af417c6b119d20361577adf1753d58312d0cbad75a8cb38aebaa0c69"
+  }
+}

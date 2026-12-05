@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TinyDoom · Paper editor</title><link rel="stylesheet" href="/editor.css"><script defer src="/editor.js"></script></head>
+<body><header><span class="brand"><svg width="28" height="32" viewBox="0 0 28 32" aria-hidden="true"><path fill="#355a50" d="M3 0h16l6 6v24H3z"/><path fill="none" stroke="white" stroke-width="1.5" d="M8 10h9m-9 5h12m-12 5h8"/></svg> TinyDoom <span>Paper editor</span></span>
+<div class="actions"><span id="status" role="status">Loading paper…</span><a href="/paper.pdf" target="_blank" rel="noopener">Open PDF ↗</a><button id="render" class="primary" disabled>Save &amp; render</button></div></header>
+<div id="notice" role="alert" hidden><span></span><button id="copy" hidden>Copy draft</button><button id="reload" hidden>Load latest</button></div>
+<div class="workspace"><aside><h2>Contents</h2><nav id="outline"></nav><div class="aside-foot"><span id="stats"></span><button id="source" disabled>LaTeX source</button></div></aside>
+<main><div class="viewbar"><span>Click a passage to edit</span><label>Zoom <select id="zoom"><option value="0.82">82%</option><option value="1" selected>100%</option><option value="1.18">118%</option><option value="1.35">135%</option></select></label></div><div id="sheets"></div></main></div>
+<dialog id="sourceDialog"><div class="dialog-head"><strong>LaTeX source</strong><button id="closeSource">Back to paper</button></div><textarea id="sourceText" spellcheck="false" aria-label="Manuscript LaTeX source"></textarea><div class="dialog-foot"><span id="sourceStatus" role="status"></span><button class="primary" id="sourceRender">Save &amp; render</button></div></dialog>
+</body></html>

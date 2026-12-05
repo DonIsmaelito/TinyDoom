@@ -1,0 +1,6 @@
+*.pt binary
+*.onnx binary
+*.pdf binary
+*.bundle binary
+*.mp4 binary
+research-archive/parts/* binary
