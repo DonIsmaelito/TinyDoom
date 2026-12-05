@@ -76,6 +76,22 @@ Across the whole round, at least one of the nine learned players reached armor o
 
 Earlier project experiments also tested sparse-reward PPO from scratch and with Doom features. Both missed the greedy development goal. The earlier recovery-continuation model missed its gate as well. Their weights were absent from the supplied policy snapshot, so this fresh panel covers the nine available playing checkpoints. The earlier Atari experiments tested adaptation after further training. The fresh MiniWorld experiment tests immediate reuse of frozen visual predictors.
 
+## Can four learned players combine their decisions?
+
+This separate prospective test followed the first 95-start panel. At every decision, all four follow-up players saw the same rolling four frames. They averaged their action probabilities, then pressed one button. We fixed the rule and the primary single-player reference before evaluating 100 new starts. 97 reached handoff.
+
+| Player | By decision 96 | By native deadline |
+|---|---:|---:|
+| Equal probability vote | 43 | 63 |
+| Original epoch 5 | 38 | 48 |
+| Route supervision, seed 0 | 41 | 58 |
+| Route supervision, seed 1 (frozen reference) | 40 | 55 |
+| Learner-visited supervision, seed 0 | 44 | 64 |
+| Learner-visited supervision, seed 1 | 38 | 59 |
+| Pick one component at random for the whole round (expected) | 40.75 | 59 |
+
+At the native deadline the vote gained 13 starts and lost 5 against the frozen reference. Its paired difference was +8.2 percentage points (95% interval [+0.0, +16.5]). Against a uniformly chosen single component, the difference was +4.1 points (interval [-1.0, +9.0]). The vote missed its prospective threshold. Against epoch 5 the vote gained 22 and lost seven, a net +15.5 points (paired interval [+5.2, +25.8]). The highest single on the new panel was learner-visited seed 0 at 64 pickups. Each vote requires four policy evaluations. The test is specific to one map and this intervention schedule.
+
 ## Reproduction
 
 CPU_BENCHMARK.md gives the commands. SELECTOR_CONTROLS.md specifies the secondary tests. The cpu-results directory contains full aggregate metrics, denominators and intervals. Four full fits ran on the laptop’s Apple M2 CPU (macOS 26.5.2, Python 3.12.0, PyTorch 2.15.0, NumPy 2.5.5, ViZDoom 1.3.3). The conditional test, when earned, uses a disjoint 300-seed schedule. All active controllers ran in disposable headless games. The laptop kiosk and the earlier confirmation stayed outside this study.
