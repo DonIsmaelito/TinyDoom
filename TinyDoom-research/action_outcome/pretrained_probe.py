@@ -55,6 +55,10 @@ def main():
         parser.add_argument('--' + name, required=True, type=Path)
     args = parser.parse_args()
     verify(args.inputs)
+    with args.checkpoint.open('rb') as stream:
+        digest = hashlib.file_digest(stream, 'sha256').hexdigest()
+    if digest != 'a96175ac59240792d9bd5e2e1769c486fca4cdc185d433fd5a3ceb75de0fcd22':
+        raise ValueError('Unexpected epoch-17 checkpoint')
     torch.set_num_threads(1)
     splits = ('train', 'validation_a', 'validation_b')
     data = [population(args.inputs, s) for s in splits]
@@ -81,8 +85,7 @@ def main():
                              frozen_vs_random_mean=compare(got['frozen'],got['random_mean']),
                              frozen_vs_raw=compare(got['frozen'],got['raw']),
                              frozen_vs_continue=compare(got['frozen'],goals[:,0]))
-    with args.checkpoint.open('rb') as stream:
-        report['checkpoint_sha256'] = hashlib.file_digest(stream,'sha256').hexdigest()
+    report['checkpoint_sha256'] = digest
     with args.out.open('x') as stream:
         json.dump(report, stream, indent=2, allow_nan=False)
         stream.write('\n')

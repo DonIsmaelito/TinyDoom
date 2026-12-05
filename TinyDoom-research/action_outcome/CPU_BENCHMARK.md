@@ -25,3 +25,21 @@ If an ensemble earns the original offline pickup gate, run its decision prospect
 ~~~sh
 python replay_selector.py --models "$R/models" --metrics "$R/score/metrics.json" --out "$R/selector-confirmation"
 ~~~
+
+To load the archived policy panel from the supplied research bundle, these commands create two detached worktrees. Run them from a clone that contains the base handoff. Keep both paths external.
+
+~~~sh
+git fetch origin live-doom-handoff
+git bundle verify "$BUNDLE"
+git fetch "$BUNDLE" refs/heads/qualia/research-handoff-2026-12
+git worktree add --detach "$HANDOFF_ROOT" ada799a96aff23bab386398cdab2d7989081ac47
+git worktree add --detach "$HANDOFF_ROOT/TinyDoom-live-benchmark" e185e43f3efd74424f5ba88aeb75225b09b16d67
+~~~
+
+The optional visual readouts use the same training-only labels and validation seeds. The companion forecast PR supplies the independent Doom shift calibration in its aggregate Doom summary or via doom_forecasts.py. EPOCH17 is the weights-only file under TinyDoom-research/results/training/cnn-k4-30ep-seed0-cont-v1 in the research handoff. Its SHA-256 is a96175ac59240792d9bd5e2e1769c486fca4cdc185d433fd5a3ceb75de0fcd22. SELECTOR_CONTROLS.md specifies the features, settings, controls and pairing.
+
+~~~sh
+python selector_controls.py --inputs "$R/inputs" --scores "$R/score/predictions.csv" --metrics "$R/score/metrics.json" --out "$R/selector-controls.json"
+python pretrained_probe.py --inputs "$R/inputs" --checkpoint "$EPOCH17" --out "$R/encoder-probe.json"
+python imagined_pickups.py --inputs "$R/inputs" --checkpoint "$EPOCH17" --calibration "$DOOM_CALIBRATION_JSON" --out "$R/imagined-pickups.json"
+~~~
