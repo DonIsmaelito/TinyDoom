@@ -55,3 +55,9 @@ To describe which starts different players solved, run panel_overlap.py on the c
 ~~~sh
 python panel_overlap.py --rows "$R/policy-panel/rows.jsonl" --out "$R/policy-panel/overlap.json"
 ~~~
+
+The follow-up policy voting test uses the same archived research checkout and environment as the panel. POLICY_VOTE.md freezes the schedule, references and thresholds. Each member of the vote sees exactly its own normal rolling four-frame window.
+
+~~~sh
+python policy_vote.py --workers 4 --out "$R/policy-vote"
+~~~
