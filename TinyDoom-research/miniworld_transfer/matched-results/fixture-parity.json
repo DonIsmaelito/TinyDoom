@@ -1,0 +1,10 @@
+{
+  "cnn": {
+    "windows": 31,
+    "max_mae_difference": 2.9802322387695312e-08
+  },
+  "convgru": {
+    "windows": 31,
+    "max_mae_difference": 0.0
+  }
+}
