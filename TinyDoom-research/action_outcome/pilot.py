@@ -1,4 +1,4 @@
-"""Prepare on CPU, run matched training on one GPU, then score on CPU."""
+"""Prepare on CPU, run matched training on CPU or one GPU, then score on CPU."""
 import argparse
 import json
 import os
@@ -41,10 +41,12 @@ def train_one(data, seed, kind, steps, device, directory, deadline=None):
 
 def fit(args):
     smoke = args.command == 'smoke'
-    device = 'cpu' if smoke else 'cuda'
-    if not smoke and not torch.cuda.is_available():
+    device = 'cpu' if smoke else args.device
+    if device == 'cuda' and not torch.cuda.is_available():
         raise RuntimeError('CUDA is required for the paid train command')
-    if not smoke and not (time.time() < args.deadline <= time.time() + 7200):
+    if not smoke and args.deadline is not None and args.deadline <= time.time():
+        raise ValueError('The experiment deadline has passed')
+    if device == 'cuda' and (args.deadline is None or args.deadline > time.time() + 7200):
         raise ValueError('Use the original reservation start time plus at most 7200 seconds')
     timing = args.command == 'timing'
     steps = 2 if smoke else 25 if timing else args.steps
@@ -60,10 +62,10 @@ def fit(args):
             print(json.dumps(run), flush=True)
     manifest = dict(mode=args.command, runs=log, steps=steps, batch=BATCH, torch=str(torch.__version__),
                     python=platform.python_version(), numpy=np.__version__, device=device,
-                    hardware=platform.machine() if smoke else torch.cuda.get_device_name(),
+                    hardware=platform.machine() if device == 'cpu' else torch.cuda.get_device_name(),
                     completed_unix=time.time(), reservation_deadline=getattr(args, 'deadline', None))
     (args.out / 'completed.json').write_text(json.dumps(manifest, indent=2))
-    if timing:
+    if timing and args.deadline is not None:
         remaining = max(0, args.deadline - time.time() - 120)
         per_step = sum(r['seconds'] for r in log) / steps
         projected = min(1000, int(remaining / max(2 * per_step * 1.25, 1e-9)))
@@ -87,7 +89,8 @@ def main():
         if name == 'train':
             sub.add_argument('--steps', type=int, default=1000)
         if name in ('timing', 'train'):
-            sub.add_argument('--deadline', type=int, required=True, help='Unix UTC reservation cutoff')
+            sub.add_argument('--device', choices=('cuda', 'cpu'), default='cuda')
+            sub.add_argument('--deadline', type=int, help='Unix UTC cutoff (required for CUDA)')
         if name == 'score':
             sub.add_argument('--models', type=Path, required=True)
             sub.add_argument('--baseline', type=Path, required=True)

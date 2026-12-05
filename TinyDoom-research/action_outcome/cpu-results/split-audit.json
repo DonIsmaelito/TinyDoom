@@ -1,0 +1,33 @@
+{
+  "splits": {
+    "train": {
+      "usable": 2237,
+      "distinct_seed": 2237,
+      "distinct_rgb": 2237
+    },
+    "validation_a": {
+      "usable": 560,
+      "distinct_seed": 560,
+      "distinct_rgb": 560
+    },
+    "validation_b": {
+      "usable": 561,
+      "distinct_seed": 561,
+      "distinct_rgb": 561
+    }
+  },
+  "cross": {
+    "train/validation_a": {
+      "identical_seed": 0,
+      "identical_rgb": 0
+    },
+    "train/validation_b": {
+      "identical_seed": 0,
+      "identical_rgb": 0
+    },
+    "validation_a/validation_b": {
+      "identical_seed": 0,
+      "identical_rgb": 0
+    }
+  }
+}
