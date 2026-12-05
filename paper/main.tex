@@ -1813,7 +1813,7 @@ To see where a turn led, I replayed each handoff three ways after a scripted or 
 I reused the Doom forecaster's first two layers in one reinforcement learning player. In MiniWorld \citep{miniworld}, I froze the Doom forecaster and recorded three routes per view to check its predictions (Figure~\ref{fig:app-transfer}).
 
 \section{Methods}
-I could check a drawing of a left turn by pressing left in the game. To tell whether turning there helped the player, I had to see where the hallway led.
+I developed different methods for each complex component of the companion. From drawing a frame in the Doom world to predicting the correct action to solve the maze level.
 
 \subsection{Action-conditioned U-Net and ConvGRU world models}
 After the turn in Figure~\ref{fig:frames}, most of the wall is still visible. I asked a U-Net to draw what changed. It compressed the picture $x_t$ into a grid, added a learned vector for button $a_t$, then decoded the change using two skip connections to recover fine detail. Adding that change to the picture gave the forecast, $\hat x_{t+1}=x_t+f_\theta(x_t,a_t)$.
