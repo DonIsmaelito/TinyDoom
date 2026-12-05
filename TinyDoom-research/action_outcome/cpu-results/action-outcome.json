@@ -1,0 +1,574 @@
+{
+  "validation_a": {
+    "eligible": 560,
+    "complete_pairs": 506,
+    "material_pairs": 331,
+    "discordant": 235,
+    "fixed_pickups": {
+      "continue": 212,
+      "left": 162,
+      "right": 173
+    },
+    "oracle_pickups": 304,
+    "random_turn_expected_pickups": 167.5,
+    "models": {
+      "baseline": {
+        "material_accuracy": 0.7371601208459214,
+        "mean_travel_regret": 5.4896666494691875
+      },
+      "direct_17": {
+        "material_accuracy": 0.7371601462364197,
+        "mean_travel_regret": 6.238065719604492,
+        "selected_pickups": 213,
+        "choices": [
+          346,
+          88,
+          126
+        ],
+        "discordant_pickup_rank": 0.6085106382978723,
+        "pickup_gain_vs_continue": [
+          0.0017857142857142857,
+          -0.023214285714285715,
+          0.026785714285714284
+        ],
+        "pickup_gain_vs_random_turn": [
+          0.08125,
+          0.048214285714285716,
+          0.11428571428571428
+        ]
+      },
+      "direct_29": {
+        "material_accuracy": 0.7250755429267883,
+        "mean_travel_regret": 6.4479780197143555,
+        "selected_pickups": 211,
+        "choices": [
+          397,
+          123,
+          40
+        ],
+        "discordant_pickup_rank": 0.6042553191489362,
+        "pickup_gain_vs_continue": [
+          -0.0017857142857142857,
+          -0.023214285714285715,
+          0.019642857142857142
+        ],
+        "pickup_gain_vs_random_turn": [
+          0.07767857142857143,
+          0.04375,
+          0.1125
+        ]
+      },
+      "direct": {
+        "material_accuracy": 0.7703927755355835,
+        "mean_travel_regret": 5.467629432678223,
+        "selected_pickups": 213,
+        "choices": [
+          387,
+          105,
+          68
+        ],
+        "discordant_pickup_rank": 0.6148936170212767,
+        "pickup_gain_vs_continue": [
+          0.0017857142857142857,
+          -0.02142857142857143,
+          0.023214285714285715
+        ],
+        "pickup_gain_vs_random_turn": [
+          0.08125,
+          0.04642857142857143,
+          0.11607142857142858
+        ]
+      },
+      "auxiliary_17": {
+        "material_accuracy": 0.7432023882865906,
+        "mean_travel_regret": 6.168253421783447,
+        "selected_pickups": 214,
+        "choices": [
+          375,
+          94,
+          91
+        ],
+        "discordant_pickup_rank": 0.6127659574468085,
+        "pickup_gain_vs_continue": [
+          0.0035714285714285713,
+          -0.017857142857142856,
+          0.025
+        ],
+        "pickup_gain_vs_random_turn": [
+          0.08303571428571428,
+          0.048214285714285716,
+          0.11696428571428572
+        ]
+      },
+      "auxiliary_29": {
+        "material_accuracy": 0.7613292932510376,
+        "mean_travel_regret": 6.205283164978027,
+        "selected_pickups": 210,
+        "choices": [
+          363,
+          120,
+          77
+        ],
+        "discordant_pickup_rank": 0.6063829787234043,
+        "pickup_gain_vs_continue": [
+          -0.0035714285714285713,
+          -0.025,
+          0.017857142857142856
+        ],
+        "pickup_gain_vs_random_turn": [
+          0.07589285714285714,
+          0.04196428571428571,
+          0.10982142857142857
+        ]
+      },
+      "auxiliary": {
+        "material_accuracy": 0.7673715949058533,
+        "mean_travel_regret": 5.176485538482666,
+        "selected_pickups": 209,
+        "choices": [
+          362,
+          113,
+          85
+        ],
+        "discordant_pickup_rank": 0.5893617021276596,
+        "pickup_gain_vs_continue": [
+          -0.005357142857142857,
+          -0.02857142857142857,
+          0.01607142857142857
+        ],
+        "pickup_gain_vs_random_turn": [
+          0.07410714285714286,
+          0.039285714285714285,
+          0.10803571428571429
+        ]
+      }
+    },
+    "movement_accuracy_deltas": {
+      "direct_vs_baseline": [
+        0.03323262839879154,
+        -0.015105740181268883,
+        0.08157099697885196
+      ],
+      "auxiliary_vs_baseline": [
+        0.030211480362537766,
+        -0.021148036253776436,
+        0.08157099697885196
+      ],
+      "auxiliary_vs_direct": [
+        -0.0030211480362537764,
+        -0.045317220543806644,
+        0.03625377643504532
+      ]
+    },
+    "pickup_delta_aux_vs_direct": [
+      -0.007142857142857143,
+      -0.02142857142857143,
+      0.007142857142857143
+    ],
+    "scheduled": 600,
+    "excluded_before_handoff": 40,
+    "incomplete_motion_pairs": 54,
+    "arm_stop_counts": {
+      "continue": {
+        "decision_cap": 259,
+        "engine_timeout": 89,
+        "goal": 212
+      },
+      "left": {
+        "decision_cap": 305,
+        "engine_timeout": 93,
+        "goal": 162
+      },
+      "right": {
+        "decision_cap": 293,
+        "engine_timeout": 94,
+        "goal": 173
+      }
+    }
+  },
+  "validation_b": {
+    "eligible": 561,
+    "complete_pairs": 512,
+    "material_pairs": 337,
+    "discordant": 221,
+    "fixed_pickups": {
+      "continue": 193,
+      "left": 159,
+      "right": 138
+    },
+    "oracle_pickups": 279,
+    "random_turn_expected_pickups": 148.5,
+    "models": {
+      "baseline": {
+        "material_accuracy": 0.7270029673590505,
+        "mean_travel_regret": 5.384177433314335
+      },
+      "direct_17": {
+        "material_accuracy": 0.6854599118232727,
+        "mean_travel_regret": 7.5366058349609375,
+        "selected_pickups": 192,
+        "choices": [
+          339,
+          92,
+          130
+        ],
+        "discordant_pickup_rank": 0.5927601809954751,
+        "pickup_gain_vs_continue": [
+          -0.0017825311942959,
+          -0.024955436720142603,
+          0.0213903743315508
+        ],
+        "pickup_gain_vs_random_turn": [
+          0.07754010695187166,
+          0.04367201426024955,
+          0.11140819964349376
+        ]
+      },
+      "direct_29": {
+        "material_accuracy": 0.7002967596054077,
+        "mean_travel_regret": 7.199766635894775,
+        "selected_pickups": 193,
+        "choices": [
+          375,
+          135,
+          51
+        ],
+        "discordant_pickup_rank": 0.6357466063348416,
+        "pickup_gain_vs_continue": [
+          0.0,
+          -0.0196078431372549,
+          0.0196078431372549
+        ],
+        "pickup_gain_vs_random_turn": [
+          0.07932263814616755,
+          0.045454545454545456,
+          0.1140819964349376
+        ]
+      },
+      "direct": {
+        "material_accuracy": 0.7121661901473999,
+        "mean_travel_regret": 6.7726616859436035,
+        "selected_pickups": 196,
+        "choices": [
+          376,
+          119,
+          66
+        ],
+        "discordant_pickup_rank": 0.6199095022624435,
+        "pickup_gain_vs_continue": [
+          0.0053475935828877,
+          -0.0142602495543672,
+          0.024955436720142603
+        ],
+        "pickup_gain_vs_random_turn": [
+          0.08467023172905526,
+          0.049910873440285206,
+          0.12032085561497326
+        ]
+      },
+      "auxiliary_17": {
+        "material_accuracy": 0.7240356206893921,
+        "mean_travel_regret": 6.706559181213379,
+        "selected_pickups": 200,
+        "choices": [
+          360,
+          88,
+          113
+        ],
+        "discordant_pickup_rank": 0.6018099547511312,
+        "pickup_gain_vs_continue": [
+          0.012477718360071301,
+          -0.008912655971479501,
+          0.0338680926916221
+        ],
+        "pickup_gain_vs_random_turn": [
+          0.09180035650623886,
+          0.0570409982174688,
+          0.12745098039215685
+        ]
+      },
+      "auxiliary_29": {
+        "material_accuracy": 0.7002967596054077,
+        "mean_travel_regret": 6.452326774597168,
+        "selected_pickups": 196,
+        "choices": [
+          361,
+          116,
+          84
+        ],
+        "discordant_pickup_rank": 0.6380090497737556,
+        "pickup_gain_vs_continue": [
+          0.0053475935828877,
+          -0.0142602495543672,
+          0.024955436720142603
+        ],
+        "pickup_gain_vs_random_turn": [
+          0.08467023172905526,
+          0.05080213903743316,
+          0.11942959001782531
+        ]
+      },
+      "auxiliary": {
+        "material_accuracy": 0.7329376935958862,
+        "mean_travel_regret": 6.133490085601807,
+        "selected_pickups": 197,
+        "choices": [
+          369,
+          113,
+          79
+        ],
+        "discordant_pickup_rank": 0.6289592760180995,
+        "pickup_gain_vs_continue": [
+          0.0071301247771836,
+          -0.0142602495543672,
+          0.026737967914438502
+        ],
+        "pickup_gain_vs_random_turn": [
+          0.08645276292335116,
+          0.05169340463458111,
+          0.12121212121212122
+        ]
+      }
+    },
+    "movement_accuracy_deltas": {
+      "direct_vs_baseline": [
+        -0.01483679525222552,
+        -0.06824925816023739,
+        0.03857566765578635
+      ],
+      "auxiliary_vs_baseline": [
+        0.005934718100890208,
+        -0.04747774480712166,
+        0.05934718100890208
+      ],
+      "auxiliary_vs_direct": [
+        0.020771513353115726,
+        -0.026706231454005934,
+        0.06824925816023739
+      ]
+    },
+    "pickup_delta_aux_vs_direct": [
+      0.0017825311942959,
+      -0.012477718360071301,
+      0.016042780748663103
+    ],
+    "scheduled": 600,
+    "excluded_before_handoff": 39,
+    "incomplete_motion_pairs": 49,
+    "arm_stop_counts": {
+      "continue": {
+        "decision_cap": 277,
+        "engine_timeout": 91,
+        "goal": 193
+      },
+      "left": {
+        "decision_cap": 308,
+        "engine_timeout": 94,
+        "goal": 159
+      },
+      "right": {
+        "decision_cap": 327,
+        "engine_timeout": 96,
+        "goal": 138
+      }
+    }
+  },
+  "pooled": {
+    "eligible": 1121,
+    "complete_pairs": 1018,
+    "material_pairs": 668,
+    "discordant": 456,
+    "fixed_pickups": {
+      "continue": 405,
+      "left": 321,
+      "right": 311
+    },
+    "oracle_pickups": 583,
+    "random_turn_expected_pickups": 316.0,
+    "models": {
+      "baseline": {
+        "material_accuracy": 0.7320359281437125,
+        "mean_travel_regret": 5.436611169438456
+      },
+      "direct_17": {
+        "material_accuracy": 0.711077868938446,
+        "mean_travel_regret": 6.891162395477295,
+        "selected_pickups": 405,
+        "choices": [
+          685,
+          180,
+          256
+        ],
+        "discordant_pickup_rank": 0.6008771929824561,
+        "pickup_gain_vs_continue": [
+          0.0,
+          -0.01694915254237288,
+          0.01694915254237288
+        ],
+        "pickup_gain_vs_random_turn": [
+          0.07939339875111508,
+          0.05618867082961642,
+          0.10347903657448707
+        ]
+      },
+      "direct_29": {
+        "material_accuracy": 0.71257483959198,
+        "mean_travel_regret": 6.826087474822998,
+        "selected_pickups": 404,
+        "choices": [
+          772,
+          258,
+          91
+        ],
+        "discordant_pickup_rank": 0.6195175438596491,
+        "pickup_gain_vs_continue": [
+          -0.0008920606601248885,
+          -0.015165031222123104,
+          0.014272970561998216
+        ],
+        "pickup_gain_vs_random_turn": [
+          0.07850133809099019,
+          0.054415700267618196,
+          0.10347903657448707
+        ]
+      },
+      "direct": {
+        "material_accuracy": 0.7410179376602173,
+        "mean_travel_regret": 6.123991966247559,
+        "selected_pickups": 409,
+        "choices": [
+          763,
+          224,
+          134
+        ],
+        "discordant_pickup_rank": 0.6173245614035088,
+        "pickup_gain_vs_continue": [
+          0.003568242640499554,
+          -0.01159678858162355,
+          0.01873327386262266
+        ],
+        "pickup_gain_vs_random_turn": [
+          0.08296164139161463,
+          0.058876003568242644,
+          0.1079393398751115
+        ]
+      },
+      "auxiliary_17": {
+        "material_accuracy": 0.7335329055786133,
+        "mean_travel_regret": 6.438992500305176,
+        "selected_pickups": 414,
+        "choices": [
+          735,
+          182,
+          204
+        ],
+        "discordant_pickup_rank": 0.6074561403508771,
+        "pickup_gain_vs_continue": [
+          0.008028545941123996,
+          -0.007136485280999108,
+          0.0231935771632471
+        ],
+        "pickup_gain_vs_random_turn": [
+          0.08742194469223907,
+          0.06289027653880463,
+          0.11195361284567351
+        ]
+      },
+      "auxiliary_29": {
+        "material_accuracy": 0.7305389046669006,
+        "mean_travel_regret": 6.329532623291016,
+        "selected_pickups": 406,
+        "choices": [
+          724,
+          236,
+          161
+        ],
+        "discordant_pickup_rank": 0.6217105263157895,
+        "pickup_gain_vs_continue": [
+          0.0008920606601248885,
+          -0.013380909901873328,
+          0.016057091882247992
+        ],
+        "pickup_gain_vs_random_turn": [
+          0.08028545941123996,
+          0.056645851917930416,
+          0.1048171275646744
+        ]
+      },
+      "auxiliary": {
+        "material_accuracy": 0.75,
+        "mean_travel_regret": 5.657808303833008,
+        "selected_pickups": 406,
+        "choices": [
+          731,
+          226,
+          164
+        ],
+        "discordant_pickup_rank": 0.6085526315789473,
+        "pickup_gain_vs_continue": [
+          0.0008920606601248885,
+          -0.013380909901873328,
+          0.016057091882247992
+        ],
+        "pickup_gain_vs_random_turn": [
+          0.08028545941123996,
+          0.056645851917930416,
+          0.10526315789473684
+        ]
+      }
+    },
+    "movement_accuracy_deltas": {
+      "direct_vs_baseline": [
+        0.008982035928143712,
+        -0.02694610778443114,
+        0.04491017964071856
+      ],
+      "auxiliary_vs_baseline": [
+        0.017964071856287425,
+        -0.019461077844311378,
+        0.05538922155688623
+      ],
+      "auxiliary_vs_direct": [
+        0.008982035928143712,
+        -0.02245508982035928,
+        0.040419161676646706
+      ]
+    },
+    "pickup_delta_aux_vs_direct": [
+      -0.0026761819803746653,
+      -0.012488849241748439,
+      0.007136485280999108
+    ],
+    "scheduled": 1200,
+    "excluded_before_handoff": 79,
+    "incomplete_motion_pairs": 103,
+    "arm_stop_counts": {
+      "continue": {
+        "decision_cap": 536,
+        "engine_timeout": 180,
+        "goal": 405
+      },
+      "left": {
+        "decision_cap": 613,
+        "engine_timeout": 187,
+        "goal": 321
+      },
+      "right": {
+        "decision_cap": 620,
+        "engine_timeout": 190,
+        "goal": 311
+      }
+    }
+  },
+  "decision": {
+    "direct": {
+      "movement_gate": false,
+      "offline_pickup_gate": false
+    },
+    "auxiliary": {
+      "movement_gate": false,
+      "offline_pickup_gate": false
+    },
+    "credit_auxiliary_for_movement": false
+  }
+}

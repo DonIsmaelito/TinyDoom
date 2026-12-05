@@ -43,3 +43,15 @@ python selector_controls.py --inputs "$R/inputs" --scores "$R/score/predictions.
 python pretrained_probe.py --inputs "$R/inputs" --checkpoint "$EPOCH17" --out "$R/encoder-probe.json"
 python imagined_pickups.py --inputs "$R/inputs" --checkpoint "$EPOCH17" --calibration "$DOOM_CALIBRATION_JSON" --out "$R/imagined-pickups.json"
 ~~~
+
+For a positive and a negative example from each saved block, replay the first changed success and first changed failure in seed order. This audit regenerates all four starting frames, makes the model's decision before playing the continuations, checks all twelve button traces through pickup or timeout, and compares the outcomes with the archived labels.
+
+~~~sh
+python verify_saved_choices.py --inputs "$R/inputs" --controls "$R/selector-controls.json" --models "$R/models" --out "$R/saved-replay.json"
+~~~
+
+To describe which starts different players solved, run panel_overlap.py on the completed panel. It reports the union of the nine learned players' successes, overlap with the map teacher, and extra pickups after decision 96. The union uses hindsight over entire runs and is an exploratory count.
+
+~~~sh
+python panel_overlap.py --rows "$R/policy-panel/rows.jsonl" --out "$R/policy-panel/overlap.json"
+~~~

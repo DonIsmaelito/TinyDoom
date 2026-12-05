@@ -54,7 +54,7 @@ def collect(seed):
     for name,opening in OPENINGS.items():
         with replay(row,fixtures) as game:
             for step in range(96):
-                if game.end:
+                if game.end or game.goal_tic is not None:
                     break
                 game.step(opening[step] if step < len(opening) else EPOCH5(game.history()))
             arms[name] = int(game.goal_tic is not None)

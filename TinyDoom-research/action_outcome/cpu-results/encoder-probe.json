@@ -1,0 +1,114 @@
+{
+  "validation_a": {
+    "n": 560,
+    "pickups": {
+      "raw": 210,
+      "frozen": 207,
+      "random_17": 214,
+      "random_29": 211,
+      "random_mean": 213
+    },
+    "frozen_vs_random_mean": {
+      "gained": 7,
+      "lost": 13,
+      "mean_and_ci": [
+        -0.010714285714285714,
+        -0.026785714285714284,
+        0.005357142857142857
+      ]
+    },
+    "frozen_vs_raw": {
+      "gained": 18,
+      "lost": 21,
+      "mean_and_ci": [
+        -0.005357142857142857,
+        -0.026785714285714284,
+        0.01607142857142857
+      ]
+    },
+    "frozen_vs_continue": {
+      "gained": 13,
+      "lost": 18,
+      "mean_and_ci": [
+        -0.008928571428571428,
+        -0.02857142857142857,
+        0.010714285714285714
+      ]
+    }
+  },
+  "validation_b": {
+    "n": 561,
+    "pickups": {
+      "raw": 188,
+      "frozen": 199,
+      "random_17": 191,
+      "random_29": 195,
+      "random_mean": 196
+    },
+    "frozen_vs_random_mean": {
+      "gained": 10,
+      "lost": 7,
+      "mean_and_ci": [
+        0.0053475935828877,
+        -0.008912655971479501,
+        0.0196078431372549
+      ]
+    },
+    "frozen_vs_raw": {
+      "gained": 22,
+      "lost": 11,
+      "mean_and_ci": [
+        0.0196078431372549,
+        0.0,
+        0.0392156862745098
+      ]
+    },
+    "frozen_vs_continue": {
+      "gained": 20,
+      "lost": 14,
+      "mean_and_ci": [
+        0.0106951871657754,
+        -0.008912655971479501,
+        0.03208556149732621
+      ]
+    }
+  },
+  "pooled": {
+    "n": 1121,
+    "pickups": {
+      "raw": 398,
+      "frozen": 406,
+      "random_17": 405,
+      "random_29": 406,
+      "random_mean": 409
+    },
+    "frozen_vs_random_mean": {
+      "gained": 17,
+      "lost": 20,
+      "mean_and_ci": [
+        -0.0026761819803746653,
+        -0.013380909901873328,
+        0.008028545941123996
+      ]
+    },
+    "frozen_vs_raw": {
+      "gained": 40,
+      "lost": 32,
+      "mean_and_ci": [
+        0.007136485280999108,
+        -0.007136485280999108,
+        0.021409455842997322
+      ]
+    },
+    "frozen_vs_continue": {
+      "gained": 33,
+      "lost": 32,
+      "mean_and_ci": [
+        0.0008920606601248885,
+        -0.012488849241748439,
+        0.015165031222123104
+      ]
+    }
+  },
+  "checkpoint_sha256": "a96175ac59240792d9bd5e2e1769c486fca4cdc185d433fd5a3ceb75de0fcd22"
+}

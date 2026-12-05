@@ -1,0 +1,40 @@
+{
+  "usable": 95,
+  "caps": {
+    "96": {
+      "any_of_nine_learned": 68,
+      "epoch5": 31,
+      "teacher": 67,
+      "teacher_only_vs_epoch5": 37,
+      "epoch5_only_vs_teacher": 1,
+      "alternative_learned_rescues_vs_epoch5": 37,
+      "teacher_success_outside_all_learned": 9,
+      "any_learned_success_outside_teacher": 10,
+      "no_learned_or_teacher_pickup": 18
+    },
+    "525": {
+      "any_of_nine_learned": 75,
+      "epoch5": 44,
+      "teacher": 82,
+      "teacher_only_vs_epoch5": 39,
+      "epoch5_only_vs_teacher": 1,
+      "alternative_learned_rescues_vs_epoch5": 31,
+      "teacher_success_outside_all_learned": 8,
+      "any_learned_success_outside_teacher": 1,
+      "no_learned_or_teacher_pickup": 12
+    }
+  },
+  "extra_pickups_after_96": {
+    "script": 5,
+    "teacher": 15,
+    "epoch5": 13,
+    "four-0": 17,
+    "continuous-0": 14,
+    "four-1": 9,
+    "continuous-1": 19,
+    "route-0": 12,
+    "learner-0": 15,
+    "route-1": 17,
+    "learner-1": 18
+  }
+}

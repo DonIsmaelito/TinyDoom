@@ -1,5 +1,7 @@
 # TinyDoom action outcome pilot
 
+The full matched CPU study is in [CPU_RESULTS.md](CPU_RESULTS.md), with [reproduction commands](CPU_BENCHMARK.md), [secondary comparison protocols](SELECTOR_CONTROLS.md) and [aggregate scores](cpu-results). The original pilot specification follows.
+
 Determine whether four RGB frames at handoff can predict the consequences of continuing epoch 5, turning left twice then walking forward six decisions, or doing the same to the right. Both recovery options return to epoch 5 after decision eight. All choices have the same 96-decision budget. The prepared corpus contains 2,237 usable training handoffs and two evaluation groups of 560 and 561. Each group has all three real engine outcomes for each starting picture. CPU_EVIDENCE.txt explains the collection and its gate. RESEARCH_PROMPT.md is the assignment.
 
 ## Before attaching a GPU

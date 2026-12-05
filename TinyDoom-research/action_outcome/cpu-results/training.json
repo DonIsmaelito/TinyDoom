@@ -1,0 +1,42 @@
+{
+  "mode": "train",
+  "runs": [
+    {
+      "kind": "direct",
+      "seed": 17,
+      "steps": 1000,
+      "seconds": 116.83948095794767,
+      "final_loss": 0.4223637580871582
+    },
+    {
+      "kind": "auxiliary",
+      "seed": 17,
+      "steps": 1000,
+      "seconds": 191.65672412503045,
+      "final_loss": 0.5092964172363281
+    },
+    {
+      "kind": "direct",
+      "seed": 29,
+      "steps": 1000,
+      "seconds": 235.67576224997174,
+      "final_loss": 0.40171757340431213
+    },
+    {
+      "kind": "auxiliary",
+      "seed": 29,
+      "steps": 1000,
+      "seconds": 343.5388425409328,
+      "final_loss": 0.4548197090625763
+    }
+  ],
+  "steps": 1000,
+  "batch": 64,
+  "torch": "2.15.0",
+  "python": "3.12.0",
+  "numpy": "2.5.5",
+  "device": "cpu",
+  "hardware": "arm64",
+  "completed_unix": 1796445243.349898,
+  "reservation_deadline": null
+}

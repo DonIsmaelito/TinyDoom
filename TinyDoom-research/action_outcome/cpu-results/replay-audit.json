@@ -1,0 +1,9 @@
+{
+  "checked_starts": 4,
+  "rescues": 2,
+  "regressions": 2,
+  "exact_rgb_anchors": 4,
+  "exact_model_choices": 4,
+  "exact_action_traces": 12,
+  "exact_pickup_outcomes": 12
+}

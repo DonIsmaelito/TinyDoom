@@ -1,0 +1,20 @@
+{
+  "validation_a": {
+    "rows": 560,
+    "fixed_arms_verified": 3,
+    "learned_policies_verified": 6,
+    "hindsight_upper_bound_verified": true
+  },
+  "validation_b": {
+    "rows": 561,
+    "fixed_arms_verified": 3,
+    "learned_policies_verified": 6,
+    "hindsight_upper_bound_verified": true
+  },
+  "pooled": {
+    "rows": 1121,
+    "fixed_arms_verified": 3,
+    "learned_policies_verified": 6,
+    "hindsight_upper_bound_verified": true
+  }
+}
