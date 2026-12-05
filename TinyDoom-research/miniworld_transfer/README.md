@@ -1,5 +1,7 @@
 # Does TinyDoom know which way the camera turned in a second game?
 
+For the frozen CNN and ConvGRU comparison in both games, see [the matched results](MATCHED_RESULTS.md), [the protocol](HISTORY.md) and [the aggregate scores](matched-results).
+
 Run the frozen replication first. The question is whether the Doom epoch-17 world model can associate a button sequence with the right visual future in a game it has never seen. A second question is whether training on Doom helps the model adapt to the new game. Keep these results separate. This study measures image prediction. The live kiosk and the separate Doom pickup pilot have their own protocols.
 
 ## Why MiniWorld Maze
