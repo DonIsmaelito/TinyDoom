@@ -1,0 +1,228 @@
+{
+  "description": "Three previously scored synthetic starts from the 95-usable-start native-deadline controller panel.",
+  "sources": {
+    "rows": "Controller action hashes, pickup decisions, terminal causes and decision counts are from the original policy-panel/rows.jsonl.",
+    "anchors": "The stack digest uses the decoded RGB bytes of the original 64 by 256 handoff PNG, top to bottom and oldest to newest.",
+    "timing": "Native 320 by 240 RGB hashes and elapsed engine tics were measured in the tic-by-tic replay of the matching archived action trace. A null goal_tic means no armor pickup."
+  },
+  "benchmark_commit": "e185e43f3efd74424f5ba88aeb75225b09b16d67",
+  "vizdoom": "1.3.3",
+  "source_sha256": {
+    "TinyDoom-research/results/live-policy-e185e43/selected.pt": "2bf455d489aec52b164ca07ff04f2ab6737b6023bcadb8a5013cbb529724be62",
+    "TinyDoom-research/live_handoff/branch_policy/pixel_policy.py": "e56eff554b46600777220e70bfee798e9058d85488cb4fac307e8e8def77bff7",
+    "TinyDoom-live-benchmark/TinyDoom-research/live_handoff/benchmark/environment.py": "78f4eecdc7daa27c97e1e89f807a939f585deb5a59547a8915a5f22493107d13",
+    "TinyDoom-live-benchmark/TinyDoom-research/live_handoff/benchmark/record.py": "87bc6e1044ed3f43978d630f9137b9672c1f7c1b503a08439caca1a1cdba894c",
+    "TinyDoom-research/live_handoff/branch_policy/probe_stall_recovery.py": "37974695ee2c19eb0c1784437284dec978e281100a2f95caa4512ed0b54425e1",
+    "TinyDoom-research/live_handoff/branch_policy/route_teacher.py": "ef0a1053424232bcecd43affc7b77bf99eb11fd13f2606adf2da0d796917d438",
+    "TinyDoom-research/live_handoff/branch_policy/recovery-pilot-protocol.md": "2f619dc536cae0af6fb144c130d379b39070e91c12e8ffc75bd8ea617b0e0ec9",
+    "TinyDoom-live-benchmark/collect.py": "3db47d75a57ad17030ef1f5ff13973e327bf971bfbb968aa29990e97910fd5cb",
+    "my_way_home.cfg": "3dc0eb5e3557df7918484f91bdc4bc13b78cf67c6a6eaf2052e8ad66cfccbe46",
+    "my_way_home.wad": "18e98ff4c9186808eb00696b799cfe88a79e7486429c1692aafbed8ef359c0b1"
+  },
+  "checkpoint_sha256": {
+    "epoch5": "2bf455d489aec52b164ca07ff04f2ab6737b6023bcadb8a5013cbb529724be62",
+    "four-0": "331798084ae74d8cdb4ea510af9df32e249e0483d4118da6f53d0ed194428280",
+    "continuous-0": "c2bbc0097dc42dd3db8ef6712f8b71b9c6e276d1f7aa179a2e16de22c7b0c599",
+    "four-1": "643bd199deebce933c8ad1282a8fa10925e97ae8fac26f509884d662624b7498",
+    "continuous-1": "9e527abe643a6d1e008960987c2da32a925b510f2cc08970f5244ab8616c3fa1",
+    "route-0": "bc572ab9f8814158118f1d76142f0793c878c9e6ee4e196c1c4aa57bb19b49b3",
+    "learner-0": "db3310f00ef6c7f7f0978cee1bb0e3ad9d3e2b58e23ef6cb5191a8b66d70501b",
+    "route-1": "6d23bf0f4b400a8d23c69a43681a6b4d80fda59c1207089f70c0752cd51a5885",
+    "learner-1": "861eb396cb20825fad26b1458fb83f9d66d08214cc9cf0d4392f93ed59d77306"
+  },
+  "controller_panel_sha256": "7c58886583274695b46c6a61664be246844572a996ca8a61a04a6e6589c488fe",
+  "archived_rows_sha256": "92b0822776bf44dddb70ee8a9b695f01e8717156a7470caecc95d5e9eec9ad1b",
+  "seeds": {
+    "412017": {
+      "driver": "uniform",
+      "release_decisions": 320,
+      "idle_decisions": 70,
+      "remaining_tics": 540,
+      "anchor_tic": 1570,
+      "anchor_sha256": "d515f00784e3e0f72017c4ef877f65af2a45b92715cf43074b126e51fc0c9199",
+      "anchor_stack_sha256": "d1e5955c09cdfa07cd8a46b0d9171a389e22547ec3728559a839f9f0e3f677a5",
+      "anchor_native_rgb_sha256": "660267908e4ab199809ca84c525b65b4342940c5a5784fbe8888b6d673037e8b",
+      "include_prefix": false,
+      "runs": {
+        "script": {
+          "trace_sha256": "738632a59287568ef9ad5609419a84832571ee2db461712c613d0bdff6c506b8",
+          "decisions": 25,
+          "pickup_decision": 25,
+          "stop": "goal",
+          "goal_tic": 97,
+          "end_tic": 98
+        },
+        "teacher": {
+          "trace_sha256": "ae9dce8b8b94fdf2a1210d63700186a8f95d0c5feca0434a777127ed0161ecc4",
+          "decisions": 28,
+          "pickup_decision": 28,
+          "stop": "goal",
+          "goal_tic": 110,
+          "end_tic": 111
+        },
+        "epoch5": {
+          "trace_sha256": "2e6f4a63864d63dea9e64070ad3be122cd8715ebbc3fe9c3b42321c624174826",
+          "decisions": 53,
+          "pickup_decision": 52,
+          "stop": "goal",
+          "goal_tic": 208,
+          "end_tic": 209
+        },
+        "four-0": {
+          "trace_sha256": "ef42af3f3974c667db9f3d284f7ea935162f51e20d134bdc5ad711bfb56f9351",
+          "decisions": 33,
+          "pickup_decision": 32,
+          "stop": "goal",
+          "goal_tic": 128,
+          "end_tic": 129
+        },
+        "continuous-0": {
+          "trace_sha256": "4401876fcee0185737a10b431581fe9dcb479f8fbb65a5288fc3cbfb1c5fb0a4",
+          "decisions": 31,
+          "pickup_decision": 31,
+          "stop": "goal",
+          "goal_tic": 121,
+          "end_tic": 122
+        },
+        "four-1": {
+          "trace_sha256": "aaad9f6b1b91aac21e803879475092db72f11be5ade968ca360eb79299c2554e",
+          "decisions": 29,
+          "pickup_decision": 29,
+          "stop": "goal",
+          "goal_tic": 113,
+          "end_tic": 114
+        },
+        "continuous-1": {
+          "trace_sha256": "4083883fee55afe55b5b85072e63dad76f8908e884e3e1ccb7cff5cff10d03a4",
+          "decisions": 135,
+          "pickup_decision": null,
+          "stop": "engine_timeout",
+          "goal_tic": null,
+          "end_tic": 540
+        },
+        "route-0": {
+          "trace_sha256": "024c7b3f3c9c54dc05ffba45faa98133cbe06d39bb1a5dd268d4f2a4d1a9139e",
+          "decisions": 135,
+          "pickup_decision": null,
+          "stop": "engine_timeout",
+          "goal_tic": null,
+          "end_tic": 540
+        },
+        "learner-0": {
+          "trace_sha256": "7434f37989250f585dcaf7f4ab5f387abbffc945f5a5f11d1a74e96192f07f7a",
+          "decisions": 40,
+          "pickup_decision": 39,
+          "stop": "goal",
+          "goal_tic": 156,
+          "end_tic": 157
+        },
+        "route-1": {
+          "trace_sha256": "2a48210a5e620d68f4b7b107bc00c6e5350b688d523ae15bb53fcf0e077f6e06",
+          "decisions": 29,
+          "pickup_decision": 29,
+          "stop": "goal",
+          "goal_tic": 113,
+          "end_tic": 114
+        },
+        "learner-1": {
+          "trace_sha256": "72791f2035bc7ccbaa5830cb9c506046c8df48c1b791accbdc7044a80944cab6",
+          "decisions": 135,
+          "pickup_decision": null,
+          "stop": "engine_timeout",
+          "goal_tic": null,
+          "end_tic": 540
+        }
+      }
+    },
+    "412007": {
+      "driver": "scripted",
+      "release_decisions": 320,
+      "idle_decisions": 70,
+      "remaining_tics": 540,
+      "anchor_tic": 1570,
+      "anchor_sha256": "eded10053fb017ac7ad314f2548ddf53bdee953f347d3f05b74f559456db8bdc",
+      "anchor_stack_sha256": "e5ff24df8b269935d807f996839129245313f767f36ab510723e792e6fc33cb5",
+      "anchor_native_rgb_sha256": "5188bdd922bfae906e0f45d1a63e8dadb1efce8f13643b1f483562dcbdcc682f",
+      "include_prefix": true,
+      "runs": {
+        "script": {
+          "trace_sha256": "8df8d3838688b11369ffc10ab34582c527d6b261072cd0c108c974582edf846c",
+          "decisions": 115,
+          "pickup_decision": 115,
+          "stop": "goal",
+          "goal_tic": 458,
+          "end_tic": 459
+        },
+        "epoch5": {
+          "trace_sha256": "db70fd6bb79c79586e8a788934e49572cfbb86b1acd925d89a2ebbfcf19ba65c",
+          "decisions": 24,
+          "pickup_decision": 23,
+          "stop": "goal",
+          "goal_tic": 92,
+          "end_tic": 93
+        },
+        "learner-0": {
+          "trace_sha256": "730cfc9b651bc012869a580dc348c0f34d66bcbc05a6543e2ea8f3d03a60e8f5",
+          "decisions": 24,
+          "pickup_decision": 24,
+          "stop": "goal",
+          "goal_tic": 94,
+          "end_tic": 95
+        },
+        "teacher": {
+          "trace_sha256": "482052d9412120ee6a9c569d9e156959a56ce81e695f96572022c9752cda3908",
+          "decisions": 25,
+          "pickup_decision": 25,
+          "stop": "goal",
+          "goal_tic": 98,
+          "end_tic": 99
+        }
+      }
+    },
+    "412012": {
+      "driver": "uniform",
+      "release_decisions": 64,
+      "idle_decisions": 0,
+      "remaining_tics": 1844,
+      "anchor_tic": 266,
+      "anchor_sha256": "01acd95315d385d2bb52384e421b7713da49adee818e19881f8bd097bae9c83d",
+      "anchor_stack_sha256": "dab67bcdd1e83d88026e059ff6d67633f06802b3fac8b9467098511afd0469a9",
+      "anchor_native_rgb_sha256": "0d43b245549142c9d58f1ee30f2a4f4a353c7427f8cbb56d6b94098bd6976328",
+      "include_prefix": false,
+      "runs": {
+        "script": {
+          "trace_sha256": "6a8659bccd10a6630cea798c5cef95b1f3af9421f47ffd816a146669be384db1",
+          "decisions": 461,
+          "pickup_decision": null,
+          "stop": "engine_timeout",
+          "goal_tic": null,
+          "end_tic": 1844
+        },
+        "epoch5": {
+          "trace_sha256": "4b4ce2de5925f82b0776c6f78804152d78c6f4a5b8336b4b0243ed7214f6f18c",
+          "decisions": 461,
+          "pickup_decision": null,
+          "stop": "engine_timeout",
+          "goal_tic": null,
+          "end_tic": 1844
+        },
+        "learner-0": {
+          "trace_sha256": "1d3144d86db9105f7042df40d2cce014d3e9768d9386ad06158c1dfaf975e2eb",
+          "decisions": 87,
+          "pickup_decision": 87,
+          "stop": "goal",
+          "goal_tic": 345,
+          "end_tic": 346
+        },
+        "teacher": {
+          "trace_sha256": "b666b9cf31fcd63b2db9d7a96ff441c0cabce0627c5cb69ea197ba4f788ffe77",
+          "decisions": 67,
+          "pickup_decision": 66,
+          "stop": "goal",
+          "goal_tic": 264,
+          "end_tic": 265
+        }
+      }
+    }
+  }
+}

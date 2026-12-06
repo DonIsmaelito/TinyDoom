@@ -2,7 +2,15 @@
 
 TinyDoom began with a question I had while watching my father play Doom. If he let go of the keys halfway down a hallway, could a model take over and find the armor? I tested that handoff in ViZDoom's *My Way Home* maze. The player sees the game screen and can walk forward, turn left or turn right. Finding the armor before the round ends counts as a win.
 
-[Read the paper](paper/TinyDoom.pdf) · [Watch the player find the armor](spectator/learner-0.mp4) · [Inspect the replay](spectator/replay.json)
+[Read the paper](paper/TinyDoom.pdf) · [Watch a single player's run](spectator/learner-0.mp4) · [Inspect its replay](spectator/replay.json)
+
+## Watch four players take over
+
+[![Four ViZDoom views from the same handoff. Epoch 5 turns in place while Learner-0 and the map-aware teacher reach the armor.](spectator/comparison/handoff-preview.gif)](spectator/comparison/handoffs.mp4?raw=1)
+
+The full video follows two handoffs. In the first, Epoch 5 finds the armor in 2.63 seconds, just ahead of Learner-0. At **0:29**, they start again facing a wall. This time Epoch 5 spends the whole round turning on the same spot. Learner-0 reaches the armor in 9.86 seconds. The small trail beside each view shows the difference between looking around and actually moving.
+
+[Watch or download *Who finds the armor?* (1:33, MP4)](spectator/comparison/handoffs.mp4?raw=1) · [See all four videos and the replay evidence](spectator/comparison/README.md)
 
 ## What can the player see?
 

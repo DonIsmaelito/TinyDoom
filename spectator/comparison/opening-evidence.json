@@ -1,0 +1,198 @@
+{
+  "benchmark_commit": "e185e43f3efd74424f5ba88aeb75225b09b16d67",
+  "vizdoom": "1.3.3",
+  "fps": 35,
+  "torch": "2.15.0",
+  "python": "3.12.0",
+  "weights_sha256": {
+    "auxiliary-17.pt": "12ea48bb80bf14f004099263a5df88baf98d12583494696cf13abd0401724f8f",
+    "auxiliary-29.pt": "747e35e4bada02e63788c034e57f48093ace7e0aa2ce351b29ffb9bde390bdf9",
+    "direct-17.pt": "945b23ad8803dc55da90c8373f1b03bf5c4e5724918d6970a4b12258d2a46aa2",
+    "direct-29.pt": "3bf184b737d539f5c910f99992c811a3a8c14231e872a313f51098ea8fa32028",
+    "epoch5": "2bf455d489aec52b164ca07ff04f2ab6737b6023bcadb8a5013cbb529724be62"
+  },
+  "forks_sqlite_sha256": "23a2cf4ec60dd9ac2b13aea45d49eee0cfe1ea1d1eb0f9450be380610abe7b9e",
+  "benchmark_sources_sha256": {
+    "TinyDoom-research/results/live-policy-e185e43/selected.pt": "2bf455d489aec52b164ca07ff04f2ab6737b6023bcadb8a5013cbb529724be62",
+    "TinyDoom-research/live_handoff/branch_policy/pixel_policy.py": "e56eff554b46600777220e70bfee798e9058d85488cb4fac307e8e8def77bff7",
+    "TinyDoom-live-benchmark/TinyDoom-research/live_handoff/benchmark/environment.py": "78f4eecdc7daa27c97e1e89f807a939f585deb5a59547a8915a5f22493107d13",
+    "TinyDoom-live-benchmark/TinyDoom-research/live_handoff/benchmark/record.py": "87bc6e1044ed3f43978d630f9137b9672c1f7c1b503a08439caca1a1cdba894c",
+    "TinyDoom-research/live_handoff/branch_policy/probe_stall_recovery.py": "37974695ee2c19eb0c1784437284dec978e281100a2f95caa4512ed0b54425e1",
+    "TinyDoom-research/live_handoff/branch_policy/route_teacher.py": "ef0a1053424232bcecd43affc7b77bf99eb11fd13f2606adf2da0d796917d438",
+    "TinyDoom-research/live_handoff/branch_policy/recovery-pilot-protocol.md": "2f619dc536cae0af6fb144c130d379b39070e91c12e8ffc75bd8ea617b0e0ec9",
+    "TinyDoom-live-benchmark/collect.py": "3db47d75a57ad17030ef1f5ff13973e327bf971bfbb968aa29990e97910fd5cb",
+    "my_way_home.cfg": "3dc0eb5e3557df7918484f91bdc4bc13b78cf67c6a6eaf2052e8ad66cfccbe46",
+    "my_way_home.wad": "18e98ff4c9186808eb00696b799cfe88a79e7486429c1692aafbed8ef359c0b1"
+  },
+  "reference_predictions_sha256": "e44c5516ab8e19ab4e15c0b509ab66396504296abd9f039d19759795609b0298",
+  "selection": "First archived direct rescue and first direct regression by seed in validation_b.",
+  "clock": "Relative to the verified handoff in native 35 Hz tics. First positive armor tic defines pickup. All arms stop after a maximum of 96 four-tic decisions.",
+  "openings": {
+    "continue": [],
+    "left": [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "right": [
+      2,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "action_ids": [
+    "forward",
+    "turn left",
+    "turn right"
+  ],
+  "cohort": {
+    "usable": 1121,
+    "continue": 405,
+    "direct": {
+      "pickups": 409,
+      "gained": 39,
+      "lost": 35
+    },
+    "auxiliary": {
+      "pickups": 406,
+      "gained": 38,
+      "lost": 37
+    }
+  },
+  "starts": [
+    {
+      "seed": 220017,
+      "selection": "first_rescue",
+      "split": "validation_b",
+      "driver": "uniform",
+      "release_decisions": 320,
+      "idle_decisions": 70,
+      "anchor_tic": 1570,
+      "anchor_sha256": "b4a6934cae09366f631292da8c9b9a86c3f7e173ee89f23a35ae7f1f564e4620",
+      "choices": {
+        "direct": "right",
+        "auxiliary": "continue"
+      },
+      "pickup_predictions": {
+        "direct": {
+          "continue": 0.09772007912397385,
+          "left": 0.010716283693909645,
+          "right": 0.2614852488040924
+        },
+        "auxiliary": {
+          "continue": 0.31353193521499634,
+          "left": 0.060424476861953735,
+          "right": 0.2729790210723877
+        }
+      },
+      "runs": {
+        "continue": {
+          "file": "220017-continue.mp4",
+          "frames": 385,
+          "goal_tic": null,
+          "end_tic": 384,
+          "stop": "decision_cap",
+          "decisions": 96,
+          "actions_sha256": "0f6f4ff98fae241490e57f57106777ed08338e0a42825c7a05e607f8c6a97b96",
+          "archived_buttons_and_outcome_verified": true,
+          "buttons": "222222222200221211000110001000000000000111111100000222220002202200022222222222220000022220022202"
+        },
+        "left": {
+          "file": "220017-left.mp4",
+          "frames": 385,
+          "goal_tic": null,
+          "end_tic": 384,
+          "stop": "decision_cap",
+          "decisions": 96,
+          "actions_sha256": "f16b4c75c54ceccf40fa9781108c2dc3b4743ffb39d020d9cb871b67bbab2d93",
+          "archived_buttons_and_outcome_verified": true,
+          "buttons": "110000001112120001000200010020001000200010020001000200010020001000200010020001000200010020001000"
+        },
+        "right": {
+          "file": "220017-right.mp4",
+          "frames": 136,
+          "goal_tic": 134,
+          "end_tic": 135,
+          "stop": "goal",
+          "decisions": 34,
+          "actions_sha256": "7cc8312cb1c3df41ea56756f770b5246e2411140db3ec8fa0c7f531a4aaa01b3",
+          "archived_buttons_and_outcome_verified": true,
+          "buttons": "2200000022220011111102200000000000"
+        }
+      },
+      "native_anchor_sha256": "6007967048eaeea3e9387bc9551b59a204e07c4b7f534552a85a62fcafb3be33"
+    },
+    {
+      "seed": 220037,
+      "selection": "first_regression",
+      "split": "validation_b",
+      "driver": "uniform",
+      "release_decisions": 320,
+      "idle_decisions": 70,
+      "anchor_tic": 1570,
+      "anchor_sha256": "bd0efc094e22379fba56077bb64cbab4ba2ff0d4ff729e41dbddf7468e5c2c71",
+      "choices": {
+        "direct": "left",
+        "auxiliary": "left"
+      },
+      "pickup_predictions": {
+        "direct": {
+          "continue": 0.08134235441684723,
+          "left": 0.14144575595855713,
+          "right": 0.09687301516532898
+        },
+        "auxiliary": {
+          "continue": 0.126128688454628,
+          "left": 0.17496871948242188,
+          "right": 0.17406803369522095
+        }
+      },
+      "runs": {
+        "continue": {
+          "file": "220037-continue.mp4",
+          "frames": 299,
+          "goal_tic": 297,
+          "end_tic": 298,
+          "stop": "goal",
+          "decisions": 75,
+          "actions_sha256": "ec1b938a9a65b24094b29bfc63aa5da00a1cdedff13b65b0283efed7f68fc9d0",
+          "archived_buttons_and_outcome_verified": true,
+          "buttons": "222222222222220002022000022222020202200000000000200202222000222000000000100"
+        },
+        "left": {
+          "file": "220037-left.mp4",
+          "frames": 385,
+          "goal_tic": null,
+          "end_tic": 384,
+          "stop": "decision_cap",
+          "decisions": 96,
+          "actions_sha256": "82d1d7798e4dec3faeb4950cd12183cbec86cea78c74268d71f2a697249aaa2b",
+          "archived_buttons_and_outcome_verified": true,
+          "buttons": "110000002222222222222222221201212121212121212121212121212121212121212121212121212121212121212121"
+        },
+        "right": {
+          "file": "220037-right.mp4",
+          "frames": 385,
+          "goal_tic": null,
+          "end_tic": 384,
+          "stop": "decision_cap",
+          "decisions": 96,
+          "actions_sha256": "ccd60d59eeace85d38e94f9d70b3b231a840d6d2d45738b8872ec0659756d7fe",
+          "archived_buttons_and_outcome_verified": true,
+          "buttons": "220000002222222222222220212121212121212121212121212121212121212121212121212121212121212121212121"
+        }
+      },
+      "native_anchor_sha256": "c178401c83b995690b707a146f43dda215abfbf1172594706866b698fd96c141"
+    }
+  ]
+}
